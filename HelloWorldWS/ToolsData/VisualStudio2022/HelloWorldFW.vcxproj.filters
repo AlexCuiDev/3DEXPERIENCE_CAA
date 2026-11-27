@@ -2,16 +2,16 @@
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
     <Filter Include="IdentityCard">
-      <UniqueIdentifier>{13c2f52a-c2e3-495b-9ab8-47e27b19e213}</UniqueIdentifier>
+      <UniqueIdentifier>{2890c29f-4c3d-4d26-8c3e-56c92c9662ac}</UniqueIdentifier>
     </Filter>
     <Filter Include="PrivateInterfaces">
-      <UniqueIdentifier>{204c3eb4-b5fd-446b-a34d-022307fd5f8b}</UniqueIdentifier>
+      <UniqueIdentifier>{f01405df-df75-4266-a26b-aa1f385e8afb}</UniqueIdentifier>
     </Filter>
     <Filter Include="ProtectedInterfaces">
-      <UniqueIdentifier>{cd4d438d-82b8-4064-a257-fa66f7161b90}</UniqueIdentifier>
+      <UniqueIdentifier>{9b8a73b4-0cba-4aa7-854c-bc19f3ed4159}</UniqueIdentifier>
     </Filter>
     <Filter Include="PublicInterfaces">
-      <UniqueIdentifier>{cee23bce-7621-4bbd-96d3-5f64e54cf38f}</UniqueIdentifier>
+      <UniqueIdentifier>{890b51b6-637d-42a9-8d34-4b1bcf18e344}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>

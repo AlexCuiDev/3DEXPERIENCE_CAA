@@ -20,7 +20,7 @@
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
-    <ProjectGuid>{96da2736-b3f6-4140-b605-2c8e08daa03d}</ProjectGuid>
+    <ProjectGuid>{54b85532-7c7e-4396-b71f-b73b1f75f508}</ProjectGuid>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
@@ -63,12 +63,45 @@
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup />
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\HelloWorldFW\HelloWorldBatch.m\LocalInterfaces;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\PrivateInterfaces;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\PrivateGenerated\win_b64;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\ProtectedInterfaces;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\ProtectedGenerated\win_b64;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\PublicInterfaces;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\PublicGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\BSFBuildtimeData\ProtectedInterfaces;C:\Program Files\Dassault Systemes\B426\.\BSFBuildtimeData\ProtectedGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\BSFBuildtimeData\PublicInterfaces;C:\Program Files\Dassault Systemes\B426\.\BSFBuildtimeData\PublicGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SpecialAPI\ProtectedInterfaces;C:\Program Files\Dassault Systemes\B426\.\SpecialAPI\ProtectedGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SpecialAPI\PublicInterfaces;C:\Program Files\Dassault Systemes\B426\.\SpecialAPI\PublicGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\System\PublicInterfaces;C:\Program Files\Dassault Systemes\B426\.\System\PublicGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SystemTS\PrivateInterfaces;C:\Program Files\Dassault Systemes\B426\.\SystemTS\PrivateGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SystemTS\ProtectedInterfaces;C:\Program Files\Dassault Systemes\B426\.\SystemTS\ProtectedGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SystemTS\PublicInterfaces;C:\Program Files\Dassault Systemes\B426\.\SystemTS\PublicGenerated\win_b64;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_WINDOWS_SOURCE;_ALLOW_KEYWORD_MACROS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
     </Link>
   </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\HelloWorldFW\HelloWorldBatch.m\LocalInterfaces;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\PrivateInterfaces;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\PrivateGenerated\win_b64;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\ProtectedInterfaces;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\ProtectedGenerated\win_b64;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\PublicInterfaces;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\PublicGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\BSFBuildtimeData\ProtectedInterfaces;C:\Program Files\Dassault Systemes\B426\.\BSFBuildtimeData\ProtectedGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\BSFBuildtimeData\PublicInterfaces;C:\Program Files\Dassault Systemes\B426\.\BSFBuildtimeData\PublicGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SpecialAPI\ProtectedInterfaces;C:\Program Files\Dassault Systemes\B426\.\SpecialAPI\ProtectedGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SpecialAPI\PublicInterfaces;C:\Program Files\Dassault Systemes\B426\.\SpecialAPI\PublicGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\System\PublicInterfaces;C:\Program Files\Dassault Systemes\B426\.\System\PublicGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SystemTS\PrivateInterfaces;C:\Program Files\Dassault Systemes\B426\.\SystemTS\PrivateGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SystemTS\ProtectedInterfaces;C:\Program Files\Dassault Systemes\B426\.\SystemTS\ProtectedGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SystemTS\PublicInterfaces;C:\Program Files\Dassault Systemes\B426\.\SystemTS\PublicGenerated\win_b64;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_WINDOWS_SOURCE;_ALLOW_KEYWORD_MACROS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ConformanceMode>no</ConformanceMode>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\HelloWorldFW\HelloWorldBatch.m\LocalInterfaces;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\PrivateInterfaces;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\PrivateGenerated\win_b64;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\ProtectedInterfaces;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\ProtectedGenerated\win_b64;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\PublicInterfaces;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\PublicGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\BSFBuildtimeData\ProtectedInterfaces;C:\Program Files\Dassault Systemes\B426\.\BSFBuildtimeData\ProtectedGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\BSFBuildtimeData\PublicInterfaces;C:\Program Files\Dassault Systemes\B426\.\BSFBuildtimeData\PublicGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SpecialAPI\ProtectedInterfaces;C:\Program Files\Dassault Systemes\B426\.\SpecialAPI\ProtectedGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SpecialAPI\PublicInterfaces;C:\Program Files\Dassault Systemes\B426\.\SpecialAPI\PublicGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\System\PublicInterfaces;C:\Program Files\Dassault Systemes\B426\.\System\PublicGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SystemTS\PrivateInterfaces;C:\Program Files\Dassault Systemes\B426\.\SystemTS\PrivateGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SystemTS\ProtectedInterfaces;C:\Program Files\Dassault Systemes\B426\.\SystemTS\ProtectedGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SystemTS\PublicInterfaces;C:\Program Files\Dassault Systemes\B426\.\SystemTS\PublicGenerated\win_b64;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_WINDOWS_SOURCE;_ALLOW_KEYWORD_MACROS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ConformanceMode>no</ConformanceMode>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\HelloWorldFW\HelloWorldBatch.m\LocalInterfaces;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\PrivateInterfaces;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\PrivateGenerated\win_b64;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\ProtectedInterfaces;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\ProtectedGenerated\win_b64;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\PublicInterfaces;D:\.0WORK\GithubCode\3DEXPERIENCE_CAA\HelloWorldWS\.\HelloWorldFW\PublicGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\BSFBuildtimeData\ProtectedInterfaces;C:\Program Files\Dassault Systemes\B426\.\BSFBuildtimeData\ProtectedGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\BSFBuildtimeData\PublicInterfaces;C:\Program Files\Dassault Systemes\B426\.\BSFBuildtimeData\PublicGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SpecialAPI\ProtectedInterfaces;C:\Program Files\Dassault Systemes\B426\.\SpecialAPI\ProtectedGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SpecialAPI\PublicInterfaces;C:\Program Files\Dassault Systemes\B426\.\SpecialAPI\PublicGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\System\PublicInterfaces;C:\Program Files\Dassault Systemes\B426\.\System\PublicGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SystemTS\PrivateInterfaces;C:\Program Files\Dassault Systemes\B426\.\SystemTS\PrivateGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SystemTS\ProtectedInterfaces;C:\Program Files\Dassault Systemes\B426\.\SystemTS\ProtectedGenerated\win_b64;C:\Program Files\Dassault Systemes\B426\.\SystemTS\PublicInterfaces;C:\Program Files\Dassault Systemes\B426\.\SystemTS\PublicGenerated\win_b64;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_WINDOWS_SOURCE;_ALLOW_KEYWORD_MACROS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ConformanceMode>no</ConformanceMode>
+    </ClCompile>
+  </ItemDefinitionGroup>
   <ItemGroup>
     <None Include="..\..\..\HelloWorldFW\HelloWorldBatch.m\Imakefile.mk" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\HelloWorldFW\HelloWorldBatch.m\src\HelloWorld.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

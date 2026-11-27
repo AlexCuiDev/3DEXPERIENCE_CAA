@@ -1,0 +1,48 @@
+# ===== Visual Studio 本地缓存 =====
+.vs/
+*.suo
+*.vsidx
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
+*.VC.opendb
+*.ipch
+*.sdf
+*.opensdf
+
+# ===== 3DEXPERIENCE build system 输出 =====
+# 注意：Imakefile.mk / *.dico 是手写源码，不要用 *.mk 或 *.dico 通配
+Objects/
+win_b64/
+win_b64.doc/
+LocalGenerated/
+ImportedInterfaces/win_b64/
+Install_config_win_b64
+*.mkdg
+*.mkb
+*.manifest
+*.HeaderTable.file
+*.HeaderTable.map
+*.hl
+*.data
+HeaderDir.txt
+
+# ===== Visual Studio 编译输出 =====
+x64/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.exe
+*.recipe
+*.log
+*.tlog/
+*.lastbuildstate
+*.FileListAbsolute.txt
+
+# ===== 操作系统 =====
+Thumbs.db
+desktop.ini
+.DS_Store

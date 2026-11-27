@@ -1,0 +1,7 @@
+# Interface dictionary (mandatory for R2024x!)
+# Format: ClassName InterfaceName LibraryName
+#
+# Without this entry, the runtime framework does NOT know that
+# HelloWorldCmdAddin implements CATIAfrGeneralWksAddin,
+# and your toolbar button will never appear.
+HelloWorldCmdAddin CATIAfrGeneralWksAddin libHelloWorldCmd

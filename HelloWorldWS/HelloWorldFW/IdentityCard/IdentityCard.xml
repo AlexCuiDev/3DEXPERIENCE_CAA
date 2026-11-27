@@ -2,5 +2,13 @@
 <codeFramework xmlns="http://www.3ds.ic" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.3ds.ic ICModel.xsd">
   <prerequisite name="System" access="Public" expose="ExposePrereq" />
   <prerequisite name="SpecialAPI" access="Public" expose="ExposePrereq" />
+  <!-- Prereqs for HelloWorldCmd.m Add-in module -->
+  <prerequisite name="AfrFoundation" access="Public" expose="ExposePrereq" />
+  <prerequisite name="AfrInterfaces" access="Public" expose="ExposePrereq" />
+  <prerequisite name="CATMathematics" access="Public" expose="ExposePrereq" />
+  <prerequisite name="Dialog" access="Public" expose="ExposePrereq" />
+  <prerequisite name="JS0FM" access="Public" expose="ExposePrereq" />
+  <prerequisite name="JS0GROUP" access="Public" expose="ExposePrereq" />
+  <prerequisite name="SystemTS" access="Public" expose="ExposePrereq" />
 </codeFramework>
 

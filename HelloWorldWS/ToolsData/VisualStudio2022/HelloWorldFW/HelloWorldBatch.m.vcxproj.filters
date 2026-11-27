@@ -2,13 +2,16 @@
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
     <Filter Include="LocalInterfaces">
-      <UniqueIdentifier>{6acde06e-e54d-4568-b11d-078f193c4360}</UniqueIdentifier>
+      <UniqueIdentifier>{e03e1001-fe6d-4916-974c-ed4e7e0f4472}</UniqueIdentifier>
     </Filter>
     <Filter Include="src">
-      <UniqueIdentifier>{b7af4362-0442-4ce4-954c-e64569f6c38f}</UniqueIdentifier>
+      <UniqueIdentifier>{071cc6d5-cb7d-45c6-b230-a603e879811e}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="..\..\..\HelloWorldFW\HelloWorldBatch.m\src\HelloWorld.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
     <None Include="..\..\..\HelloWorldFW\HelloWorldBatch.m\Imakefile.mk">
       <Filter>
       </Filter>
